@@ -3,6 +3,7 @@ import * as csv from 'csv'
 
 const specialUsePromos = [
     "Brush of Heavenly Rites",
+    "Brutus, Summa Rudis",
     "Cracker Bauble",
     "Diamond Hands",
     "Fabric of Blossoms",
@@ -29,8 +30,11 @@ const specialUsePromos = [
     "Silversheen Needle",
     "Spirit of Christmas",
     "Squizzy & Floof",
+    "Taipanis, Dracai of Judgement",
     "Tales of Adventure",
     "Taylor",
+    "The Librarian, Magister of History",
+    "Theryon, Magister of Justice",
     "Venomback Fabric",
     "Yorick, Weaver of Tales",
 ]

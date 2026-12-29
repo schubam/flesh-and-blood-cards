@@ -2056,7 +2056,7 @@ JdRbp7cnCzB8PLFTQ8rLM	Brutal Assault	Yellow	2	2	5	3				Generic, Action, Attack		
 qhPfDmWPHpHT8gpFmNkkr	Brutal Assault	Blue	3	2	4	3				Generic, Action, Attack									Generic Action - Attack						
 Dh8tPtFJwkqg8jbGTjNWQ	Brutus, Summa Rudis						20	4		Adjudicator, Hero							Clash	"You may have cards with **clash** of any class or talent in your deck.
 
-If all heroes in a **clash** would fail to win, instead choose which hero wins the clash."	Adjudicator Hero		No		No	No	
+If all heroes in a **clash** would fail to win, instead choose which hero wins the clash."	Adjudicator Hero		No	No	No	No	No
 QNjHwWjJFcDtq8KqpHRjP	Bubba-Lubba, Run Aground	Yellow	2	3	1		5			Pirate, Necromancer, Action, Ally		Watery Grave	Action	Attack, Go again				"This enters the arena with a +1{p} counter.
 
 **Action** - {r}, {t}: **Attack**
@@ -12655,7 +12655,7 @@ LNDpF7dJmJ9CzczmmnQqp	Tailored Targeting	Red	1	0	4	3				Assassin, Action, Attack
 **Contract** - You are contracted to banish opponents' cards with the chosen name. Whenever you complete this contract, create a Silver token.
 
 Whenever you hit an opposing hero this chain link, banish the top card of their deck. If it's the named card, repeat this process."	Assassin Action - Attack				No	No	
-FtGCjcNCNGg9MkDMwtKCN	Taipanis, Dracai of Judgement						20	4		Draconic, Adjudicator, Hero								The first time each turn another hero becomes the target of a source that would deal lethal damage, you may discard a red card. If you do, choose new targets for that source.	Draconic Adjudicator Hero		No		No	No	
+FtGCjcNCNGg9MkDMwtKCN	Taipanis, Dracai of Judgement						20	4		Draconic, Adjudicator, Hero								The first time each turn another hero becomes the target of a source that would deal lethal damage, you may discard a red card. If you do, choose new targets for that source.	Draconic Adjudicator Hero		No	No	No	No	No
 hFhjbTW96DmWQPBP8C8HF	Take Aim	Red	1	0		2				Ranger, Action		Reload, Go again						"The next Ranger attack action card you play this turn gets +3{p}.
 
 **Reload**
@@ -12944,7 +12944,7 @@ QcgncKTnLcdGKQnwDjqdz	The Librarian					3				Illusionist, Mentor							Specializ
 While The Librarian is face-up in arsenal, once per turn when you create a Spectral Shield token, draw a card and put a lesson counter on The Librarian. Then if there are 3 or more lesson counters on him, banish him, search your deck for a **specialization** card, put it face-up into arsenal, and shuffle."	Illusionist Mentor			No	No	No	No
 MkgbKjT77G7hCnBdpdqKH	The Librarian, Magister of History						20	4		Light, Adjudicator, Hero		Go again						"You may have cards with Tome in their name of any class or talent in your deck.
 
-**Action** - {t}, reveal a card with Tome in its name from your inventory: Put it into your hand. Another target hero gets +1{i} until the end of their next turn. **Go again**"	Light Adjudicator Hero		No		No	No	
+**Action** - {t}, reveal a card with Tome in its name from your inventory: Put it into your hand. Another target hero gets +1{i} until the end of their next turn. **Go again**"	Light Adjudicator Hero		No	No	No	No	No
 qhgBBWfkQcrgzKMTqQ7RC	The Moat Exchange									Event								Each hero may put any number of cards from their hand or arsenal on the bottom of their deck, then draws a card for each card put on the bottom this way.	Event		No	No	No	No	No
 QhRMMbB6zPRzJJk7hJQwj	The Old Switcheroo	Blue	3	0	2	3				Reviled, Action, Attack								**Instant** - Discard this: The next time you would clash with target hero this turn, instead you reveal the top card of their deck and they reveal the top card of your deck. If you win the clash, they discard a card.	Reviled Action - Attack					No	
 RBWKndBPqQHwdWCzPnj8k	The Suspense is Killing Me	Blue	3	0		2				Guardian, Instant, Aura		Suspense						"**Suspense**
@@ -12957,7 +12957,7 @@ HBMfgJPgbmbWzJrRtJCjk	Themai				3		4			Draconic, Illusionist, Dragon, Ally						
 When Themis attacks, you may banish a card from your hero's soul. If you do, turn a card in any banished zone face-down.
 
 **Ward 4**"	Light - Angel Ally				No	No	
-DbqmMdc6Mw9jGpPQBcwRd	Theryon, Magister of Justice						20	4		Light, Adjudicator, Hero								The first time each turn another hero destroys a card they don't control, you may pay {r}{r}. If you do, they destroy a non-hero permanent they control.	Light Adjudicator Hero		No		No	No	
+DbqmMdc6Mw9jGpPQBcwRd	Theryon, Magister of Justice						20	4		Light, Adjudicator, Hero								The first time each turn another hero destroys a card they don't control, you may pay {r}{r}. If you do, they destroy a non-hero permanent they control.	Light Adjudicator Hero		No	No	No	No	No
 NwWCLDRkRhtkT8JrRnFgt	Thespian Charm	Yellow	2	0						Revered, Guardian, Instant		The Crowd Cheers						"Choose any number;
 - Destroy a Might or Vigor token.
 - **The crowd cheers** you.
