@@ -1172927,7 +1172927,14 @@
         "flavor_text": "",
         "flavor_text_plain": "",
         "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SBW001.webp",
-        "image_rotation_degrees": 0
+        "image_rotation_degrees": 0,
+        "double_sided_card_info": [
+            {
+                "other_face_unique_id": "bHwHFCFHDrHWj9PmBGrRH",
+                "is_front": true,
+                "is_DFC": true
+            }
+        ]
     },
     {
         "unique_id": "TKbRWjjBLJThMmLkTFb6q",
@@ -1174104,7 +1174111,14 @@
         "flavor_text": "",
         "flavor_text_plain": "",
         "image_url": "https://legendstory-production-s3-public.s3.amazonaws.com/media/cards/large/SBW001_BACK.webp",
-        "image_rotation_degrees": 0
+        "image_rotation_degrees": 0,
+        "double_sided_card_info": [
+            {
+                "other_face_unique_id": "bHwHFCFHDrHWj9PmBGrRH",
+                "is_front": false,
+                "is_DFC": true
+            }
+        ]
     },
     {
         "unique_id": "RLJggjWTcq6NK9PD9zQGh",
