@@ -5521,7 +5521,7 @@ This enters the arena with 2 energy counters. When it has none, destroy it.
 At the beginning of your end phase, remove an energy counter from this and create a Seismic Surge token."	Guardian Action - Aura						
 ptffGM7RrcMzNz7dLtPp8	Geyser of Seismic Stirrings	Blue	3	2		3				Guardian, Action, Aura		Go again						"**Go again**
 
-his enters the arena with an energy counter. When it has none, destroy it.
+This enters the arena with an energy counter. When it has none, destroy it.
 
 At the beginning of your end phase, remove an energy counter from this and create a Seismic Surge token."	Guardian Action - Aura						
 7qQ8nJLhDkq7b78HKHgHQ	Ghost Protocol: Architect	Red	1	0	1	3				Mechanologist, Action, Attack		Evo Upgrade					Boost	"If this was banished from boosting this turn, you may play this from your banished zone.
@@ -5792,7 +5792,7 @@ When this is equipped from anywhere other than your graveyard, put a -1{d} count
 **Blade Break**"	Assassin Equipment - Arms						
 wTC7KKjRHpQdTrHCTgkJj	Graven Justaucorpse					1				Necromancer, Equipment, Chest		Battleworn	Instant					"**Instant** - Destroy this: Discard a card. Gain {r} equal to its pitch value.
 
-**Battleworn** __"	Necromancer Equipment - Chest				No	No	
+**Battleworn**"	Necromancer Equipment - Chest				No	No	
 JccrcTgJrBnTWHqk6GnTP	Graven Vestment					2				Assassin, Equipment, Chest		Blade Break						"While this is in your graveyard, at the start of your turn, you may destroy 2 Silver you control. If you do, equip this.
 
 When this is equipped from anywhere other than your graveyard, put a -1{d} counter on it.
@@ -6368,7 +6368,7 @@ CDPJ7MNMhpFCmpRn79TP7	Hit the Jackpot									Event								"Create a Gold token.
 Draw cards equal to the total Gold you control."	Event		No	No	No	No	No
 m78fRjCfRBzTwhbrdDBBc	Hoarding of Denial					0				Guardian, Equipment, Off-Hand		Blade Break						"This gets +X{d} while defending, where X is the number of cards with cost 3 or more defending this combat chain.
 
-**Blade Break** _(When the combat chain closes, if his defended, destroy it.)"	Guardian Equipment - Off-Hand						
+**Blade Break**"	Guardian Equipment - Off-Hand						
 mNTC7Tzb7hhKr6FMtbK6B	Hocus Pocus	Red	1	0	3	3				Runeblade, Action, Attack								When this attacks, create a Runechant token.	Runeblade Action - Attack						
 kNCRpnpttdTCbrWkzkmfQ	Hocus Pocus	Yellow	2	0	2	3				Runeblade, Action, Attack								When this attacks, create a Runechant token.	Runeblade Action - Attack						
 g6KGRbQjr8rg7JbnhFRT6	Hocus Pocus	Blue	3	0	1	3				Runeblade, Action, Attack								When this attacks, create a Runechant token.	Runeblade Action - Attack						
@@ -7801,7 +7801,7 @@ r8fjLMCFnQhFrRjwpMTgK	Micro-processor	Blue	3	2						Mechanologist, Action, Item	
 
 **Once per Turn Action** - 0: Draw a card then put a card from your hand on top of your deck.
 
-**One per Turn Action** - 0: Banish the top card of your deck.
+**Once per Turn Action** - 0: Banish the top card of your deck.
 
 The first time you activate this each turn, gain 1 action point."	Mechanologist Action - Item				No	No	
 mFpKJrtphdgPmTDK7T7PJ	Midas Touch	Yellow	2	1		3				Generic, Action		Go again						"Destroy target ally. Its controller creates Gold tokens equal to its cost.
@@ -8271,7 +8271,7 @@ ph6zmRnbqhCtD7T7FwpdB	Okana Scar Wraps					2				Ninja, Equipment, Arms		Blade Br
 
 Whenever an attack you control with Vengeance in its name hits, you may equip an Edge of Autumn from your banished zone.
 
-**Blade Break** __"	Ninja Equipment - Arms				No	No	
+**Blade Break**"	Ninja Equipment - Arms				No	No	
 9WTLj9NnpqnWnpJNjpW6F	Old Favorite	Yellow	2	3	6	3				Revered, Action, Attack							The Crowd Cheers	"When this attacks, if you've been cheered this turn, create a Toughness token.
 
 When this defends, if it has 6 or more {d}, put it on the bottom of its owner's deck when the combat chain closes."	Revered Action - Attack					No	
@@ -10282,7 +10282,7 @@ When this hits a hero, banish the top card of their deck."	Assassin Action - Att
 RT8TnMD9BHtJg8Fr6DLRF	Robe of Astral Sanctuary					0				Generic, Equipment, Chest			Instant					**Instant** - {t} your hero, destroy this: Prevent the next 1 damage that would be dealt to you this turn.	Generic Equipment - Chest						
 W99DkNW9tQLbq6w6prDQB	Robe of Autumn's Fall					0				Ninja, Equipment, Chest		Arcane Barrier 1						"When an Edge of Autumn you control hits, you may destroy this. If you do, gain {r}.
 
-**Arcane Barrier 1** __"	Ninja Equipment - Chest						
+**Arcane Barrier 1**"	Ninja Equipment - Chest						
 CKdtt7jhNp8DK9QzCqGkz	Robe of Rapture					0				Wizard, Equipment, Chest		Arcane Barrier 1	Action					"**Action** - Destroy this: Gain {r}{r}{r}
 
 **Arcane Barrier 1**"	Wizard Equipment - Chest						
@@ -11194,7 +11194,7 @@ Your weapon attacks get +1{p}. If their {p} is greater than twice their base, th
 
 At the beginning of your end phase, destroy this."	Warior Action - Aura				No	No	
 HRKwRGWdmgQrf7BGPnzK7	Sharpening Sparks	Red	1	0		3				Warrior, Attack Reaction					Sharpen			"Target sword attack gets +2{p} and ""When this hits, **sharpen** this sword."""	Warrior Attack Reaction				No	No	
-RJNjgKCzrKtWJfdqRPMhg	Shatter	Yellow	2	0		3				Warrior, Attack Reaction								"Until end of turn, target 2H weapon gets ""If this would deal {p} damage, instead you may destroy target defending equipment with {d} less than the damage that would be dealt this way."	Warrior Attack Reaction				No	No	
+RJNjgKCzrKtWJfdqRPMhg	Shatter	Yellow	2	0		3				Warrior, Attack Reaction								"Until end of turn, target 2H weapon gets ""If this would deal {p} damage, instead you may destroy target defending equipment with {d} less than the damage that would be dealt this way."""	Warrior Attack Reaction				No	No	
 KCRhRBTqwf9mRfjmGnQL6	Shatter Sorcery	Blue	3	0						Generic, Instant								"Choose 1 or both;
 
 - Destroy target aura permanent with Sigil in its name.
@@ -13422,21 +13422,21 @@ BB6TLbtFwBCqtH7H7wBjj	Twin Drive	Red	1	2	5	3				Mechanologist, Action, Attack		B
 **Boost**"	Mechanologist Action - Attack				No	No	
 bnFKRwPzBKMBGRmfLQRwg	Twin Twisters	Red	1	1	3	2				Ninja, Action, Attack		Go again						"Choose 1:
 
-- this gets ""When this hits, your next attack this combat chain gets +1{p}.
+- this gets ""When this hits, your next attack this combat chain gets +1{p}.""
 
 - this gets +1{p}.
 
 **Go again**"	Ninja Action - Attack						
 hNjPMTLPRdKr6JjTRMCnd	Twin Twisters	Yellow	2	1	2	2				Ninja, Action, Attack		Go again						"Choose 1:
 
-- this gets ""When this hits, your next attack this combat chain gets +1{p}.
+- this gets ""When this hits, your next attack this combat chain gets +1{p}.""
 
 - this gets +1{p}.
 
 **Go again**"	Ninja Action - Attack						
 RrMqgK8fbbhbJMTqcKbdM	Twin Twisters	Blue	3	1	1	2				Ninja, Action, Attack		Go again						"Choose 1:
 
-- this gets ""When this hits, your next attack this combat chain gets +1{p}.
+- this gets ""When this hits, your next attack this combat chain gets +1{p}.""
 
 - this gets +1{p}.
 
@@ -14089,7 +14089,7 @@ qN9rt6FWmjTRwNC9cTrPW	Wartune Herald	Blue	3	1	5	3				Light, Illusionist, Action,
 wdLw8WtkJzf79bfKPbzj9	Wash Away	Blue	3	2		3				Mystic, Defense Reaction								If you've played another blue card this turn, this gets +2{d}.	Mystic Defense Reaction						
 QtHWQMww79tzzPLJfbQBp	Washed Up Wave					0				Pirate, Necromancer, Equipment, Arms		Blade Break					Watery Grave	"When this defends, you may discard a card or destroy the top card of your deck. If that card has watery grave, this gets +2{d}.
 
-**Blade Break** __"	Pirate Necromancer Equipment - Arms						
+**Blade Break**"	Pirate Necromancer Equipment - Arms						
 tB76Jz9T9FcQTtbFDpbmN	Water Glow Lanterns	Red	1	0		2				Illusionist, Action		Go again						"Reveal the top card of your deck. If it's red, create a Spectral Shield token.
 
 **Go again**"	Illusionist Action						
