@@ -199896,7 +199896,7 @@
         "interacts_with_keywords": [],
         "functional_text": "**Meld**\n\nChoose an action card in a graveyard with cost less than the total {h} you've gained this turn. Put it on the bottom of its owner's deck.\n\n**Go again**\n\n//\n\nGain 1{h}",
         "functional_text_plain": "Meld\nChoose an action card in a graveyard with cost less than the total {h} you've gained this turn. Put it on the bottom of its owner's deck.\nGo again\n//\nGain 1{h}",
-        "type_text": "Earth Action // Instant",
+        "type_text": "Earth Action // Earth Instant",
         "played_horizontally": true,
         "blitz_legal": true,
         "cc_legal": true,
