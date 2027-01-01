@@ -3893,7 +3893,7 @@ When this hits a hero, put a -1{d} counter on an equipment they control."	Ranger
 G9mhTdpGKD9kzDnBtgdkP	Drink 'Em Under the Table	Red	1	4	8	3				Guardian, Action, Attack		Betsy Specialization, Wager						"**Betsy Specialization**
 
 When this attacks a hero, you may **wager** with them. The winner draws a card, and the other hero discards a card."	Guardian Action - Attack				No	No	
-GH7npwLtcpTqqpKRzdnNg	Drinking Buddy	Red	1	2	6	3				Generic, Action, Attack		Go again						When this attacks, each hero may search their deck for an item with Potion or Brew in its name and put it into the arena. Each hero that does, shuffles their deck. If two or more heroes put a card into the arena this way, this gets **go again**.	Generic Action - Attack				No	No	
+GH7npwLtcpTqqpKRzdnNg	Drinking Buddy	Red	1	2	6	3				Generic, Action, Attack		Go again						When this attacks, each hero may search their deck for an item with Potion or Brew in its name and put it into the arena. Each hero that does, shuffles their deck. If two or more heroes put a card into the arena this way, this gets **go again**.	Generic Action - Attack		No	No	No	No	No
 GjBLFNBbqRDNHcgKcFnnP	Drive Brake					1				Mechanologist, Equipment, Legs		Battleworn					Boost	"Whenever you banish a Hyper Driver from boosting, remove a -1{d} counter from this.
 
 **Battleworn**"	Mechanologist Equipment - Legs				No	No	
@@ -10558,7 +10558,7 @@ CCwMfr7DptzKNpLPDwtDc	Rusted Relic	Blue	3	0						Generic, Action, Item		Arcane B
 CMbMkj6F86Kj9kPKNBwPN	Rusty Harpoon	Blue	3	0	1	3				Pirate, Ranger, Action, Arrow, Attack									Pirate Ranger Action - Arrow Attack						
 hRMhmf8qkn6pR7TWQLqgb	Ruu'di, Gem Keeper						40	4		Hero, Merchant			Once per Turn Action	Go again				"You may only have PSA graded cards in your deck.
 
-**Once per Turn Action** - {r}: Reveal the top card of your deck. If it's graded Gem Mint 10, put it into your hand, otherwise each opponent may draw a card. **Go again**"	Hero - Merchant		No		No	No	
+**Once per Turn Action** - {r}: Reveal the top card of your deck. If it's graded Gem Mint 10, put it into your hand, otherwise each opponent may draw a card. **Go again**"	Hero - Merchant		No	No	No	No	No
 bdCCWJQKkgjTNrH8PbnwQ	Sack the Shifty	Red	1	0	4	3				Assassin, Action, Attack		Contract					Go again	"**Contract** - You are contracted to banish opponents' cards with base **go again**. Whenever you complete this contract, create a Silver token.
 
 When this hits a hero, banish the top card of their deck."	Assassin Action - Attack						
